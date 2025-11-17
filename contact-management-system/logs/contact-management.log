@@ -4906,3 +4906,5395 @@ Caused by: java.lang.NumberFormatException: For input string: "0size=10"
         id=?
 2025-11-06 14:15:32 [http-nio-8080-exec-5] DEBUG o.s.security.web.FilterChainProxy - Securing OPTIONS /auth/login
 2025-11-06 14:25:17 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m25s700ms628µs600ns).
+2025-11-06 20:33:20 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.3.Final
+2025-11-06 20:33:20 [main] INFO  c.e.c.ContactManagementSystemApplication - Starting ContactManagementSystemApplication using Java 21.0.8 with PID 15256 (E:\contact-app\contact-management-system\target\classes started by HAROON TRADERS in E:\contact-app\contact-management-system)
+2025-11-06 20:33:20 [main] DEBUG c.e.c.ContactManagementSystemApplication - Running with Spring Boot v3.5.7, Spring v6.2.12
+2025-11-06 20:33:20 [main] INFO  c.e.c.ContactManagementSystemApplication - No active profile set, falling back to 1 default profile: "default"
+2025-11-06 20:33:21 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-06 20:33:21 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 64 ms. Found 5 JPA repository interfaces.
+2025-11-06 20:33:21 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-11-06 20:33:21 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-11-06 20:33:21 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-11-06 20:33:21 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.48]
+2025-11-06 20:33:21 [main] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2025-11-06 20:33:21 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1625 ms
+2025-11-06 20:33:22 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-06 20:33:22 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.33.Final
+2025-11-06 20:33:22 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-11-06 20:33:22 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-06 20:33:22 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-11-06 20:33:23 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection ConnectionID:1 ClientConnectionId: 6638bc34-aa19-47c5-8592-1eab1304c1f3
+2025-11-06 20:33:23 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-11-06 20:33:23 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 16.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-11-06 20:33:24 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-11-06 20:33:25 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-06 20:33:25 [main] INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-11-06 20:33:26 [main] DEBUG c.e.c.s.JwtAuthenticationFilter - Filter 'jwtAuthenticationFilter' configured for use
+2025-11-06 20:33:26 [main] INFO  o.s.s.c.a.a.c.InitializeAuthenticationProviderBeanManagerConfigurer$InitializeAuthenticationProviderManagerConfigurer - Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2025-11-06 20:33:26 [main] WARN  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2025-11-06 20:33:27 [main] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-11-06 20:33:28 [main] DEBUG o.s.s.web.DefaultSecurityFilterChain - Will secure any request with filters: DisableEncodeUrlFilter, WebAsyncManagerIntegrationFilter, SecurityContextHolderFilter, HeaderWriterFilter, CorsFilter, LogoutFilter, JwtAuthenticationFilter, RequestCacheAwareFilter, SecurityContextHolderAwareRequestFilter, AnonymousAuthenticationFilter, SessionManagementFilter, ExceptionTranslationFilter, AuthorizationFilter
+2025-11-06 20:33:28 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-11-06 20:33:28 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/api'
+2025-11-06 20:33:28 [main] INFO  c.e.c.ContactManagementSystemApplication - Started ContactManagementSystemApplication in 9.092 seconds (process running for 12.263)
+2025-11-06 20:33:28 [main] INFO  c.e.c.ContactManagementSystemApplication - Contact Management Application started successfully!
+2025-11-06 20:33:55 [http-nio-8080-exec-1] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-11-06 20:33:55 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-11-06 20:33:55 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2025-11-06 20:33:55 [http-nio-8080-exec-1] DEBUG o.s.security.web.FilterChainProxy - Securing OPTIONS /auth/login
+2025-11-06 20:33:55 [http-nio-8080-exec-2] DEBUG o.s.security.web.FilterChainProxy - Securing POST /auth/login
+2025-11-06 20:33:55 [http-nio-8080-exec-2] DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2025-11-06 20:33:55 [http-nio-8080-exec-2] DEBUG o.s.security.web.FilterChainProxy - Secured POST /auth/login
+2025-11-06 20:33:55 [http-nio-8080-exec-2] INFO  c.e.c.controller.AuthController - Login request received
+2025-11-06 20:33:55 [http-nio-8080-exec-2] INFO  c.e.c.service.AuthService - User login attempt
+2025-11-06 20:33:55 [http-nio-8080-exec-2] DEBUG c.e.c.s.UserDetailsServiceImpl - Loading user by username: hamza@example.com
+2025-11-06 20:33:55 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:33:55 [http-nio-8080-exec-2] DEBUG c.e.c.s.UserDetailsServiceImpl - User loaded successfully: hamza@example.com
+2025-11-06 20:33:55 [http-nio-8080-exec-2] DEBUG o.s.s.a.d.DaoAuthenticationProvider - Authenticated user
+2025-11-06 20:33:55 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:33:55 [http-nio-8080-exec-2] DEBUG c.e.c.s.UserDetailsServiceImpl - Loading user by username: hamza@example.com
+2025-11-06 20:33:55 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:33:55 [http-nio-8080-exec-2] DEBUG c.e.c.s.UserDetailsServiceImpl - User loaded successfully: hamza@example.com
+2025-11-06 20:33:55 [http-nio-8080-exec-2] DEBUG c.e.c.service.JwtService - Generating access token for user: hamza@example.com
+2025-11-06 20:33:56 [http-nio-8080-exec-2] INFO  c.e.c.service.RefreshTokenService - Creating refresh token for user: 1
+2025-11-06 20:33:56 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        rt1_0.id,
+        rt1_0.created_at,
+        rt1_0.expiry_date,
+        rt1_0.is_revoked,
+        rt1_0.token,
+        rt1_0.user_id 
+    from
+        refresh_tokens rt1_0 
+    left join
+        users u1_0 
+            on u1_0.id=rt1_0.user_id 
+    where
+        u1_0.id=?
+2025-11-06 20:33:56 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        refresh_tokens
+        (created_at, expiry_date, is_revoked, token, user_id) 
+    values
+        (?, ?, ?, ?, ?)
+2025-11-06 20:33:56 [http-nio-8080-exec-2] INFO  c.e.c.service.AuthService - User logged in successfully: 1
+2025-11-06 20:33:56 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    delete 
+    from
+        refresh_tokens 
+    where
+        id=?
+2025-11-06 20:33:56 [http-nio-8080-exec-3] DEBUG o.s.security.web.FilterChainProxy - Securing OPTIONS /contacts?page=0&size=10
+2025-11-06 20:33:56 [http-nio-8080-exec-5] DEBUG o.s.security.web.FilterChainProxy - Securing OPTIONS /contacts?page=0&size=10
+2025-11-06 20:33:56 [http-nio-8080-exec-4] DEBUG o.s.security.web.FilterChainProxy - Securing GET /contacts?page=0&size=10
+2025-11-06 20:33:56 [http-nio-8080-exec-4] DEBUG c.e.c.s.UserDetailsServiceImpl - Loading user by username: hamza@example.com
+2025-11-06 20:33:56 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:33:56 [http-nio-8080-exec-4] DEBUG c.e.c.s.UserDetailsServiceImpl - User loaded successfully: hamza@example.com
+2025-11-06 20:33:56 [http-nio-8080-exec-4] DEBUG c.e.c.s.JwtAuthenticationFilter - User authenticated: hamza@example.com
+2025-11-06 20:33:56 [http-nio-8080-exec-4] DEBUG o.s.security.web.FilterChainProxy - Secured GET /contacts?page=0&size=10
+2025-11-06 20:33:56 [http-nio-8080-exec-4] INFO  c.e.c.controller.ContactController - Get all contacts request received - page: 0, size: 10
+2025-11-06 20:33:56 [http-nio-8080-exec-4] DEBUG c.e.c.service.UserService - Getting current user: hamza@example.com
+2025-11-06 20:33:56 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:33:56 [http-nio-8080-exec-4] INFO  c.e.c.service.ContactService - Fetching all contacts for user: 1
+2025-11-06 20:33:56 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        top (?) c1_0.id,
+        c1_0.created_at,
+        c1_0.first_name,
+        c1_0.last_name,
+        c1_0.title,
+        c1_0.updated_at,
+        c1_0.user_id 
+    from
+        contacts c1_0 
+    left join
+        users u1_0 
+            on u1_0.id=c1_0.user_id 
+    where
+        u1_0.id=? 
+    order by
+        c1_0.first_name
+2025-11-06 20:33:56 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        count_big(c1_0.id) 
+    from
+        contacts c1_0 
+    left join
+        users u1_0 
+            on u1_0.id=c1_0.user_id 
+    where
+        u1_0.id=?
+2025-11-06 20:33:56 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:33:56 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:33:56 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:33:56 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:33:56 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:33:56 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:33:56 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:33:56 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:33:56 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:33:56 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:33:56 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:33:56 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:33:56 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:33:56 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:33:56 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:33:56 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:33:56 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:33:56 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:33:56 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:33:56 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:33:56 [http-nio-8080-exec-6] DEBUG o.s.security.web.FilterChainProxy - Securing GET /contacts?page=0&size=10
+2025-11-06 20:33:56 [http-nio-8080-exec-6] DEBUG c.e.c.s.UserDetailsServiceImpl - Loading user by username: hamza@example.com
+2025-11-06 20:33:56 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:33:56 [http-nio-8080-exec-6] DEBUG c.e.c.s.UserDetailsServiceImpl - User loaded successfully: hamza@example.com
+2025-11-06 20:33:56 [http-nio-8080-exec-6] DEBUG c.e.c.s.JwtAuthenticationFilter - User authenticated: hamza@example.com
+2025-11-06 20:33:56 [http-nio-8080-exec-6] DEBUG o.s.security.web.FilterChainProxy - Secured GET /contacts?page=0&size=10
+2025-11-06 20:33:56 [http-nio-8080-exec-6] INFO  c.e.c.controller.ContactController - Get all contacts request received - page: 0, size: 10
+2025-11-06 20:33:56 [http-nio-8080-exec-6] DEBUG c.e.c.service.UserService - Getting current user: hamza@example.com
+2025-11-06 20:33:56 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:33:56 [http-nio-8080-exec-6] INFO  c.e.c.service.ContactService - Fetching all contacts for user: 1
+2025-11-06 20:33:56 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        top (?) c1_0.id,
+        c1_0.created_at,
+        c1_0.first_name,
+        c1_0.last_name,
+        c1_0.title,
+        c1_0.updated_at,
+        c1_0.user_id 
+    from
+        contacts c1_0 
+    left join
+        users u1_0 
+            on u1_0.id=c1_0.user_id 
+    where
+        u1_0.id=? 
+    order by
+        c1_0.first_name
+2025-11-06 20:33:56 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        count_big(c1_0.id) 
+    from
+        contacts c1_0 
+    left join
+        users u1_0 
+            on u1_0.id=c1_0.user_id 
+    where
+        u1_0.id=?
+2025-11-06 20:33:56 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:33:56 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:33:56 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:33:56 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:33:56 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:33:56 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:33:56 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:33:56 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:33:56 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:33:56 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:33:56 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:33:56 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:33:56 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:33:56 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:33:56 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:33:56 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:33:56 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:33:56 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:33:56 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:33:56 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:34:15 [http-nio-8080-exec-7] DEBUG o.s.security.web.FilterChainProxy - Securing OPTIONS /users/profile
+2025-11-06 20:34:15 [http-nio-8080-exec-10] DEBUG o.s.security.web.FilterChainProxy - Securing OPTIONS /users/profile
+2025-11-06 20:34:15 [http-nio-8080-exec-9] DEBUG o.s.security.web.FilterChainProxy - Securing GET /users/profile
+2025-11-06 20:34:15 [http-nio-8080-exec-9] DEBUG c.e.c.s.UserDetailsServiceImpl - Loading user by username: hamza@example.com
+2025-11-06 20:34:15 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:34:15 [http-nio-8080-exec-9] DEBUG c.e.c.s.UserDetailsServiceImpl - User loaded successfully: hamza@example.com
+2025-11-06 20:34:15 [http-nio-8080-exec-9] DEBUG c.e.c.s.JwtAuthenticationFilter - User authenticated: hamza@example.com
+2025-11-06 20:34:15 [http-nio-8080-exec-9] DEBUG o.s.security.web.FilterChainProxy - Secured GET /users/profile
+2025-11-06 20:34:15 [http-nio-8080-exec-9] INFO  c.e.c.controller.UserController - Get current user profile request received
+2025-11-06 20:34:15 [http-nio-8080-exec-9] DEBUG c.e.c.service.UserService - Getting current user: hamza@example.com
+2025-11-06 20:34:15 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:34:15 [http-nio-8080-exec-9] INFO  c.e.c.service.UserService - Fetching profile for user: 1
+2025-11-06 20:34:15 [http-nio-8080-exec-8] DEBUG o.s.security.web.FilterChainProxy - Securing GET /users/profile
+2025-11-06 20:34:15 [http-nio-8080-exec-8] DEBUG c.e.c.s.UserDetailsServiceImpl - Loading user by username: hamza@example.com
+2025-11-06 20:34:15 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:34:15 [http-nio-8080-exec-8] DEBUG c.e.c.s.UserDetailsServiceImpl - User loaded successfully: hamza@example.com
+2025-11-06 20:34:15 [http-nio-8080-exec-8] DEBUG c.e.c.s.JwtAuthenticationFilter - User authenticated: hamza@example.com
+2025-11-06 20:34:15 [http-nio-8080-exec-8] DEBUG o.s.security.web.FilterChainProxy - Secured GET /users/profile
+2025-11-06 20:34:15 [http-nio-8080-exec-8] INFO  c.e.c.controller.UserController - Get current user profile request received
+2025-11-06 20:34:15 [http-nio-8080-exec-8] DEBUG c.e.c.service.UserService - Getting current user: hamza@example.com
+2025-11-06 20:34:15 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:34:15 [http-nio-8080-exec-8] INFO  c.e.c.service.UserService - Fetching profile for user: 1
+2025-11-06 20:34:22 [http-nio-8080-exec-1] DEBUG o.s.security.web.FilterChainProxy - Securing GET /contacts?page=0&size=10
+2025-11-06 20:34:22 [http-nio-8080-exec-1] DEBUG c.e.c.s.UserDetailsServiceImpl - Loading user by username: hamza@example.com
+2025-11-06 20:34:22 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:34:22 [http-nio-8080-exec-1] DEBUG c.e.c.s.UserDetailsServiceImpl - User loaded successfully: hamza@example.com
+2025-11-06 20:34:22 [http-nio-8080-exec-1] DEBUG c.e.c.s.JwtAuthenticationFilter - User authenticated: hamza@example.com
+2025-11-06 20:34:22 [http-nio-8080-exec-1] DEBUG o.s.security.web.FilterChainProxy - Secured GET /contacts?page=0&size=10
+2025-11-06 20:34:22 [http-nio-8080-exec-1] INFO  c.e.c.controller.ContactController - Get all contacts request received - page: 0, size: 10
+2025-11-06 20:34:22 [http-nio-8080-exec-1] DEBUG c.e.c.service.UserService - Getting current user: hamza@example.com
+2025-11-06 20:34:22 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:34:22 [http-nio-8080-exec-1] INFO  c.e.c.service.ContactService - Fetching all contacts for user: 1
+2025-11-06 20:34:22 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        top (?) c1_0.id,
+        c1_0.created_at,
+        c1_0.first_name,
+        c1_0.last_name,
+        c1_0.title,
+        c1_0.updated_at,
+        c1_0.user_id 
+    from
+        contacts c1_0 
+    left join
+        users u1_0 
+            on u1_0.id=c1_0.user_id 
+    where
+        u1_0.id=? 
+    order by
+        c1_0.first_name
+2025-11-06 20:34:22 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        count_big(c1_0.id) 
+    from
+        contacts c1_0 
+    left join
+        users u1_0 
+            on u1_0.id=c1_0.user_id 
+    where
+        u1_0.id=?
+2025-11-06 20:34:22 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:34:22 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:34:22 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:34:22 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:34:22 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:34:22 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:34:22 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:34:22 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:34:22 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:34:22 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:34:22 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:34:22 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:34:22 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:34:22 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:34:22 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:34:22 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:34:22 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:34:22 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:34:22 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:34:22 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:34:22 [http-nio-8080-exec-2] DEBUG o.s.security.web.FilterChainProxy - Securing GET /contacts?page=0&size=10
+2025-11-06 20:34:22 [http-nio-8080-exec-2] DEBUG c.e.c.s.UserDetailsServiceImpl - Loading user by username: hamza@example.com
+2025-11-06 20:34:22 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:34:22 [http-nio-8080-exec-2] DEBUG c.e.c.s.UserDetailsServiceImpl - User loaded successfully: hamza@example.com
+2025-11-06 20:34:22 [http-nio-8080-exec-2] DEBUG c.e.c.s.JwtAuthenticationFilter - User authenticated: hamza@example.com
+2025-11-06 20:34:22 [http-nio-8080-exec-2] DEBUG o.s.security.web.FilterChainProxy - Secured GET /contacts?page=0&size=10
+2025-11-06 20:34:22 [http-nio-8080-exec-2] INFO  c.e.c.controller.ContactController - Get all contacts request received - page: 0, size: 10
+2025-11-06 20:34:22 [http-nio-8080-exec-2] DEBUG c.e.c.service.UserService - Getting current user: hamza@example.com
+2025-11-06 20:34:22 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:34:22 [http-nio-8080-exec-2] INFO  c.e.c.service.ContactService - Fetching all contacts for user: 1
+2025-11-06 20:34:22 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        top (?) c1_0.id,
+        c1_0.created_at,
+        c1_0.first_name,
+        c1_0.last_name,
+        c1_0.title,
+        c1_0.updated_at,
+        c1_0.user_id 
+    from
+        contacts c1_0 
+    left join
+        users u1_0 
+            on u1_0.id=c1_0.user_id 
+    where
+        u1_0.id=? 
+    order by
+        c1_0.first_name
+2025-11-06 20:34:22 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        count_big(c1_0.id) 
+    from
+        contacts c1_0 
+    left join
+        users u1_0 
+            on u1_0.id=c1_0.user_id 
+    where
+        u1_0.id=?
+2025-11-06 20:34:22 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:34:22 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:34:22 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:34:22 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:34:22 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:34:22 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:34:22 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:34:22 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:34:22 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:34:22 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:34:22 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:34:22 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:34:22 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:34:22 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:34:22 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:34:22 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:34:22 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:34:22 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:34:22 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:34:22 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:34:59 [http-nio-8080-exec-3] DEBUG o.s.security.web.FilterChainProxy - Securing OPTIONS /contacts/1
+2025-11-06 20:34:59 [http-nio-8080-exec-5] DEBUG o.s.security.web.FilterChainProxy - Securing DELETE /contacts/1
+2025-11-06 20:34:59 [http-nio-8080-exec-5] DEBUG c.e.c.s.UserDetailsServiceImpl - Loading user by username: hamza@example.com
+2025-11-06 20:34:59 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:34:59 [http-nio-8080-exec-5] DEBUG c.e.c.s.UserDetailsServiceImpl - User loaded successfully: hamza@example.com
+2025-11-06 20:34:59 [http-nio-8080-exec-5] DEBUG c.e.c.s.JwtAuthenticationFilter - User authenticated: hamza@example.com
+2025-11-06 20:34:59 [http-nio-8080-exec-5] DEBUG o.s.security.web.FilterChainProxy - Secured DELETE /contacts/1
+2025-11-06 20:34:59 [http-nio-8080-exec-5] INFO  c.e.c.controller.ContactController - Delete contact request received for ID: 1
+2025-11-06 20:34:59 [http-nio-8080-exec-5] DEBUG c.e.c.service.UserService - Getting current user: hamza@example.com
+2025-11-06 20:34:59 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:34:59 [http-nio-8080-exec-5] INFO  c.e.c.service.ContactService - Deleting contact: 1 for user: 1
+2025-11-06 20:34:59 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    select
+        c1_0.id,
+        c1_0.created_at,
+        c1_0.first_name,
+        c1_0.last_name,
+        c1_0.title,
+        c1_0.updated_at,
+        c1_0.user_id 
+    from
+        contacts c1_0 
+    left join
+        users u1_0 
+            on u1_0.id=c1_0.user_id 
+    where
+        c1_0.id=? 
+        and u1_0.id=?
+2025-11-06 20:34:59 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:34:59 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:34:59 [http-nio-8080-exec-5] INFO  c.e.c.service.ContactService - Contact deleted successfully: 1
+2025-11-06 20:34:59 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    delete 
+    from
+        contact_emails 
+    where
+        id=?
+2025-11-06 20:34:59 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    delete 
+    from
+        contact_emails 
+    where
+        id=?
+2025-11-06 20:34:59 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    delete 
+    from
+        contact_phones 
+    where
+        id=?
+2025-11-06 20:34:59 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    delete 
+    from
+        contact_phones 
+    where
+        id=?
+2025-11-06 20:34:59 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    delete 
+    from
+        contacts 
+    where
+        id=?
+2025-11-06 20:34:59 [http-nio-8080-exec-4] DEBUG o.s.security.web.FilterChainProxy - Securing GET /contacts?page=0&size=10
+2025-11-06 20:34:59 [http-nio-8080-exec-4] DEBUG c.e.c.s.UserDetailsServiceImpl - Loading user by username: hamza@example.com
+2025-11-06 20:34:59 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:34:59 [http-nio-8080-exec-4] DEBUG c.e.c.s.UserDetailsServiceImpl - User loaded successfully: hamza@example.com
+2025-11-06 20:34:59 [http-nio-8080-exec-4] DEBUG c.e.c.s.JwtAuthenticationFilter - User authenticated: hamza@example.com
+2025-11-06 20:34:59 [http-nio-8080-exec-4] DEBUG o.s.security.web.FilterChainProxy - Secured GET /contacts?page=0&size=10
+2025-11-06 20:34:59 [http-nio-8080-exec-4] INFO  c.e.c.controller.ContactController - Get all contacts request received - page: 0, size: 10
+2025-11-06 20:34:59 [http-nio-8080-exec-4] DEBUG c.e.c.service.UserService - Getting current user: hamza@example.com
+2025-11-06 20:34:59 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:34:59 [http-nio-8080-exec-4] INFO  c.e.c.service.ContactService - Fetching all contacts for user: 1
+2025-11-06 20:34:59 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        top (?) c1_0.id,
+        c1_0.created_at,
+        c1_0.first_name,
+        c1_0.last_name,
+        c1_0.title,
+        c1_0.updated_at,
+        c1_0.user_id 
+    from
+        contacts c1_0 
+    left join
+        users u1_0 
+            on u1_0.id=c1_0.user_id 
+    where
+        u1_0.id=? 
+    order by
+        c1_0.first_name
+2025-11-06 20:34:59 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        count_big(c1_0.id) 
+    from
+        contacts c1_0 
+    left join
+        users u1_0 
+            on u1_0.id=c1_0.user_id 
+    where
+        u1_0.id=?
+2025-11-06 20:34:59 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:34:59 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:34:59 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:34:59 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:34:59 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:34:59 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:34:59 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:34:59 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:34:59 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:34:59 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:34:59 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:34:59 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:34:59 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:34:59 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:34:59 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:34:59 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:34:59 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:34:59 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:34:59 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:34:59 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:35:52 [http-nio-8080-exec-7] DEBUG o.s.security.web.FilterChainProxy - Securing OPTIONS /contacts/search?query=ali&page=0&size=10
+2025-11-06 20:35:52 [http-nio-8080-exec-10] DEBUG o.s.security.web.FilterChainProxy - Securing GET /contacts/search?query=ali&page=0&size=10
+2025-11-06 20:35:52 [http-nio-8080-exec-10] DEBUG c.e.c.s.UserDetailsServiceImpl - Loading user by username: hamza@example.com
+2025-11-06 20:35:52 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:35:52 [http-nio-8080-exec-10] DEBUG c.e.c.s.UserDetailsServiceImpl - User loaded successfully: hamza@example.com
+2025-11-06 20:35:52 [http-nio-8080-exec-10] DEBUG c.e.c.s.JwtAuthenticationFilter - User authenticated: hamza@example.com
+2025-11-06 20:35:52 [http-nio-8080-exec-10] DEBUG o.s.security.web.FilterChainProxy - Secured GET /contacts/search?query=ali&page=0&size=10
+2025-11-06 20:35:52 [http-nio-8080-exec-10] INFO  c.e.c.controller.ContactController - Search contacts request received - query: ali, page: 0, size: 10
+2025-11-06 20:35:52 [http-nio-8080-exec-10] DEBUG c.e.c.service.UserService - Getting current user: hamza@example.com
+2025-11-06 20:35:52 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:35:52 [http-nio-8080-exec-10] INFO  c.e.c.service.ContactService - Searching contacts for user: 1 with query: ali
+2025-11-06 20:35:52 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    select
+        top (?) c1_0.id,
+        c1_0.created_at,
+        c1_0.first_name,
+        c1_0.last_name,
+        c1_0.title,
+        c1_0.updated_at,
+        c1_0.user_id 
+    from
+        contacts c1_0 
+    where
+        c1_0.user_id=? 
+        and (
+            lower(c1_0.first_name) like lower(('%'+?+'%')) 
+            or lower(c1_0.last_name) like lower(('%'+?+'%'))
+        ) 
+    order by
+        c1_0.first_name
+2025-11-06 20:35:52 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    select
+        count_big(c1_0.id) 
+    from
+        contacts c1_0 
+    where
+        c1_0.user_id=? 
+        and (
+            lower(c1_0.first_name) like lower(('%'+?+'%')) 
+            or lower(c1_0.last_name) like lower(('%'+?+'%'))
+        )
+2025-11-06 20:35:52 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:35:52 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:35:52 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:35:52 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:35:52 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:35:52 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:35:52 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:35:52 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:35:52 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:35:52 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:35:52 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:35:52 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:35:52 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:35:52 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:35:52 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:35:52 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:35:52 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:35:52 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:35:52 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:35:52 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:36:04 [http-nio-8080-exec-9] DEBUG o.s.security.web.FilterChainProxy - Securing OPTIONS /auth/logout
+2025-11-06 20:36:04 [http-nio-8080-exec-8] DEBUG o.s.security.web.FilterChainProxy - Securing POST /auth/logout
+2025-11-06 20:36:04 [http-nio-8080-exec-8] DEBUG c.e.c.s.UserDetailsServiceImpl - Loading user by username: hamza@example.com
+2025-11-06 20:36:04 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:36:04 [http-nio-8080-exec-8] DEBUG c.e.c.s.UserDetailsServiceImpl - User loaded successfully: hamza@example.com
+2025-11-06 20:36:04 [http-nio-8080-exec-8] DEBUG c.e.c.s.JwtAuthenticationFilter - User authenticated: hamza@example.com
+2025-11-06 20:36:04 [http-nio-8080-exec-8] DEBUG o.s.security.web.FilterChainProxy - Secured POST /auth/logout
+2025-11-06 20:36:04 [http-nio-8080-exec-8] INFO  c.e.c.controller.AuthController - Logout request received
+2025-11-06 20:36:04 [http-nio-8080-exec-8] INFO  c.e.c.service.AuthService - User logout
+2025-11-06 20:36:04 [http-nio-8080-exec-8] INFO  c.e.c.service.RefreshTokenService - Revoking refresh token
+2025-11-06 20:36:04 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    select
+        rt1_0.id,
+        rt1_0.created_at,
+        rt1_0.expiry_date,
+        rt1_0.is_revoked,
+        rt1_0.token,
+        rt1_0.user_id 
+    from
+        refresh_tokens rt1_0 
+    where
+        rt1_0.token=?
+2025-11-06 20:36:04 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    update
+        refresh_tokens 
+    set
+        created_at=?,
+        expiry_date=?,
+        is_revoked=?,
+        token=?,
+        user_id=? 
+    where
+        id=?
+2025-11-06 20:37:37 [http-nio-8080-exec-2] DEBUG o.s.security.web.FilterChainProxy - Securing OPTIONS /auth/register
+2025-11-06 20:37:37 [http-nio-8080-exec-3] DEBUG o.s.security.web.FilterChainProxy - Securing POST /auth/register
+2025-11-06 20:37:37 [http-nio-8080-exec-3] DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2025-11-06 20:37:37 [http-nio-8080-exec-3] DEBUG o.s.security.web.FilterChainProxy - Secured POST /auth/register
+2025-11-06 20:37:37 [http-nio-8080-exec-3] INFO  c.e.c.controller.AuthController - Registration request received
+2025-11-06 20:37:37 [http-nio-8080-exec-3] INFO  c.e.c.service.AuthService - Registering new user
+2025-11-06 20:37:37 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    select
+        top (?) u1_0.id 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-11-06 20:37:38 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        users
+        (created_at, email, first_name, is_active, last_name, password, phone_number, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?)
+2025-11-06 20:37:38 [http-nio-8080-exec-3] INFO  c.e.c.service.AuthService - User registered successfully with ID: 3
+2025-11-06 20:37:38 [http-nio-8080-exec-3] DEBUG c.e.c.s.UserDetailsServiceImpl - Loading user by username: sarwar@gamil.com
+2025-11-06 20:37:38 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:37:38 [http-nio-8080-exec-3] DEBUG c.e.c.s.UserDetailsServiceImpl - User loaded successfully: sarwar@gamil.com
+2025-11-06 20:37:38 [http-nio-8080-exec-3] DEBUG c.e.c.service.JwtService - Generating access token for user: sarwar@gamil.com
+2025-11-06 20:37:38 [http-nio-8080-exec-3] INFO  c.e.c.service.RefreshTokenService - Creating refresh token for user: 3
+2025-11-06 20:37:38 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    select
+        rt1_0.id,
+        rt1_0.created_at,
+        rt1_0.expiry_date,
+        rt1_0.is_revoked,
+        rt1_0.token,
+        rt1_0.user_id 
+    from
+        refresh_tokens rt1_0 
+    left join
+        users u1_0 
+            on u1_0.id=rt1_0.user_id 
+    where
+        u1_0.id=?
+2025-11-06 20:37:38 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        refresh_tokens
+        (created_at, expiry_date, is_revoked, token, user_id) 
+    values
+        (?, ?, ?, ?, ?)
+2025-11-06 20:37:38 [http-nio-8080-exec-5] DEBUG o.s.security.web.FilterChainProxy - Securing GET /contacts?page=0&size=10
+2025-11-06 20:37:38 [http-nio-8080-exec-5] DEBUG c.e.c.s.UserDetailsServiceImpl - Loading user by username: sarwar@gamil.com
+2025-11-06 20:37:38 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:37:38 [http-nio-8080-exec-5] DEBUG c.e.c.s.UserDetailsServiceImpl - User loaded successfully: sarwar@gamil.com
+2025-11-06 20:37:38 [http-nio-8080-exec-5] DEBUG c.e.c.s.JwtAuthenticationFilter - User authenticated: sarwar@gamil.com
+2025-11-06 20:37:38 [http-nio-8080-exec-5] DEBUG o.s.security.web.FilterChainProxy - Secured GET /contacts?page=0&size=10
+2025-11-06 20:37:38 [http-nio-8080-exec-5] INFO  c.e.c.controller.ContactController - Get all contacts request received - page: 0, size: 10
+2025-11-06 20:37:38 [http-nio-8080-exec-5] DEBUG c.e.c.service.UserService - Getting current user: sarwar@gamil.com
+2025-11-06 20:37:38 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:37:38 [http-nio-8080-exec-5] INFO  c.e.c.service.ContactService - Fetching all contacts for user: 3
+2025-11-06 20:37:38 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    select
+        top (?) c1_0.id,
+        c1_0.created_at,
+        c1_0.first_name,
+        c1_0.last_name,
+        c1_0.title,
+        c1_0.updated_at,
+        c1_0.user_id 
+    from
+        contacts c1_0 
+    left join
+        users u1_0 
+            on u1_0.id=c1_0.user_id 
+    where
+        u1_0.id=? 
+    order by
+        c1_0.first_name
+2025-11-06 20:37:38 [http-nio-8080-exec-4] DEBUG o.s.security.web.FilterChainProxy - Securing GET /contacts?page=0&size=10
+2025-11-06 20:37:38 [http-nio-8080-exec-4] DEBUG c.e.c.s.UserDetailsServiceImpl - Loading user by username: sarwar@gamil.com
+2025-11-06 20:37:38 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:37:38 [http-nio-8080-exec-4] DEBUG c.e.c.s.UserDetailsServiceImpl - User loaded successfully: sarwar@gamil.com
+2025-11-06 20:37:38 [http-nio-8080-exec-4] DEBUG c.e.c.s.JwtAuthenticationFilter - User authenticated: sarwar@gamil.com
+2025-11-06 20:37:38 [http-nio-8080-exec-4] DEBUG o.s.security.web.FilterChainProxy - Secured GET /contacts?page=0&size=10
+2025-11-06 20:37:38 [http-nio-8080-exec-4] INFO  c.e.c.controller.ContactController - Get all contacts request received - page: 0, size: 10
+2025-11-06 20:37:38 [http-nio-8080-exec-4] DEBUG c.e.c.service.UserService - Getting current user: sarwar@gamil.com
+2025-11-06 20:37:38 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:37:38 [http-nio-8080-exec-4] INFO  c.e.c.service.ContactService - Fetching all contacts for user: 3
+2025-11-06 20:37:38 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        top (?) c1_0.id,
+        c1_0.created_at,
+        c1_0.first_name,
+        c1_0.last_name,
+        c1_0.title,
+        c1_0.updated_at,
+        c1_0.user_id 
+    from
+        contacts c1_0 
+    left join
+        users u1_0 
+            on u1_0.id=c1_0.user_id 
+    where
+        u1_0.id=? 
+    order by
+        c1_0.first_name
+2025-11-06 20:37:46 [http-nio-8080-exec-6] DEBUG o.s.security.web.FilterChainProxy - Securing GET /users/profile
+2025-11-06 20:37:46 [http-nio-8080-exec-6] DEBUG c.e.c.s.UserDetailsServiceImpl - Loading user by username: sarwar@gamil.com
+2025-11-06 20:37:46 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:37:46 [http-nio-8080-exec-6] DEBUG c.e.c.s.UserDetailsServiceImpl - User loaded successfully: sarwar@gamil.com
+2025-11-06 20:37:46 [http-nio-8080-exec-6] DEBUG c.e.c.s.JwtAuthenticationFilter - User authenticated: sarwar@gamil.com
+2025-11-06 20:37:46 [http-nio-8080-exec-6] DEBUG o.s.security.web.FilterChainProxy - Secured GET /users/profile
+2025-11-06 20:37:46 [http-nio-8080-exec-6] INFO  c.e.c.controller.UserController - Get current user profile request received
+2025-11-06 20:37:46 [http-nio-8080-exec-6] DEBUG c.e.c.service.UserService - Getting current user: sarwar@gamil.com
+2025-11-06 20:37:46 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:37:46 [http-nio-8080-exec-6] INFO  c.e.c.service.UserService - Fetching profile for user: 3
+2025-11-06 20:37:46 [http-nio-8080-exec-7] DEBUG o.s.security.web.FilterChainProxy - Securing GET /users/profile
+2025-11-06 20:37:46 [http-nio-8080-exec-7] DEBUG c.e.c.s.UserDetailsServiceImpl - Loading user by username: sarwar@gamil.com
+2025-11-06 20:37:46 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:37:46 [http-nio-8080-exec-7] DEBUG c.e.c.s.UserDetailsServiceImpl - User loaded successfully: sarwar@gamil.com
+2025-11-06 20:37:46 [http-nio-8080-exec-7] DEBUG c.e.c.s.JwtAuthenticationFilter - User authenticated: sarwar@gamil.com
+2025-11-06 20:37:46 [http-nio-8080-exec-7] DEBUG o.s.security.web.FilterChainProxy - Secured GET /users/profile
+2025-11-06 20:37:46 [http-nio-8080-exec-7] INFO  c.e.c.controller.UserController - Get current user profile request received
+2025-11-06 20:37:46 [http-nio-8080-exec-7] DEBUG c.e.c.service.UserService - Getting current user: sarwar@gamil.com
+2025-11-06 20:37:46 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:37:46 [http-nio-8080-exec-7] INFO  c.e.c.service.UserService - Fetching profile for user: 3
+2025-11-06 20:37:59 [http-nio-8080-exec-10] DEBUG o.s.security.web.FilterChainProxy - Securing GET /contacts?page=0&size=10
+2025-11-06 20:37:59 [http-nio-8080-exec-10] DEBUG c.e.c.s.UserDetailsServiceImpl - Loading user by username: sarwar@gamil.com
+2025-11-06 20:37:59 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:37:59 [http-nio-8080-exec-10] DEBUG c.e.c.s.UserDetailsServiceImpl - User loaded successfully: sarwar@gamil.com
+2025-11-06 20:37:59 [http-nio-8080-exec-10] DEBUG c.e.c.s.JwtAuthenticationFilter - User authenticated: sarwar@gamil.com
+2025-11-06 20:37:59 [http-nio-8080-exec-10] DEBUG o.s.security.web.FilterChainProxy - Secured GET /contacts?page=0&size=10
+2025-11-06 20:37:59 [http-nio-8080-exec-10] INFO  c.e.c.controller.ContactController - Get all contacts request received - page: 0, size: 10
+2025-11-06 20:37:59 [http-nio-8080-exec-10] DEBUG c.e.c.service.UserService - Getting current user: sarwar@gamil.com
+2025-11-06 20:37:59 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:37:59 [http-nio-8080-exec-10] INFO  c.e.c.service.ContactService - Fetching all contacts for user: 3
+2025-11-06 20:37:59 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    select
+        top (?) c1_0.id,
+        c1_0.created_at,
+        c1_0.first_name,
+        c1_0.last_name,
+        c1_0.title,
+        c1_0.updated_at,
+        c1_0.user_id 
+    from
+        contacts c1_0 
+    left join
+        users u1_0 
+            on u1_0.id=c1_0.user_id 
+    where
+        u1_0.id=? 
+    order by
+        c1_0.first_name
+2025-11-06 20:37:59 [http-nio-8080-exec-9] DEBUG o.s.security.web.FilterChainProxy - Securing GET /contacts?page=0&size=10
+2025-11-06 20:37:59 [http-nio-8080-exec-9] DEBUG c.e.c.s.UserDetailsServiceImpl - Loading user by username: sarwar@gamil.com
+2025-11-06 20:37:59 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:37:59 [http-nio-8080-exec-9] DEBUG c.e.c.s.UserDetailsServiceImpl - User loaded successfully: sarwar@gamil.com
+2025-11-06 20:37:59 [http-nio-8080-exec-9] DEBUG c.e.c.s.JwtAuthenticationFilter - User authenticated: sarwar@gamil.com
+2025-11-06 20:37:59 [http-nio-8080-exec-9] DEBUG o.s.security.web.FilterChainProxy - Secured GET /contacts?page=0&size=10
+2025-11-06 20:37:59 [http-nio-8080-exec-9] INFO  c.e.c.controller.ContactController - Get all contacts request received - page: 0, size: 10
+2025-11-06 20:37:59 [http-nio-8080-exec-9] DEBUG c.e.c.service.UserService - Getting current user: sarwar@gamil.com
+2025-11-06 20:37:59 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:37:59 [http-nio-8080-exec-9] INFO  c.e.c.service.ContactService - Fetching all contacts for user: 3
+2025-11-06 20:37:59 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL - 
+    select
+        top (?) c1_0.id,
+        c1_0.created_at,
+        c1_0.first_name,
+        c1_0.last_name,
+        c1_0.title,
+        c1_0.updated_at,
+        c1_0.user_id 
+    from
+        contacts c1_0 
+    left join
+        users u1_0 
+            on u1_0.id=c1_0.user_id 
+    where
+        u1_0.id=? 
+    order by
+        c1_0.first_name
+2025-11-06 20:41:33 [http-nio-8080-exec-2] DEBUG o.s.security.web.FilterChainProxy - Securing OPTIONS /contacts
+2025-11-06 20:41:33 [http-nio-8080-exec-3] DEBUG o.s.security.web.FilterChainProxy - Securing POST /contacts
+2025-11-06 20:41:33 [http-nio-8080-exec-3] DEBUG c.e.c.s.UserDetailsServiceImpl - Loading user by username: sarwar@gamil.com
+2025-11-06 20:41:33 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:41:33 [http-nio-8080-exec-3] DEBUG c.e.c.s.UserDetailsServiceImpl - User loaded successfully: sarwar@gamil.com
+2025-11-06 20:41:33 [http-nio-8080-exec-3] DEBUG c.e.c.s.JwtAuthenticationFilter - User authenticated: sarwar@gamil.com
+2025-11-06 20:41:33 [http-nio-8080-exec-3] DEBUG o.s.security.web.FilterChainProxy - Secured POST /contacts
+2025-11-06 20:41:33 [http-nio-8080-exec-3] INFO  c.e.c.controller.ContactController - Create contact request received
+2025-11-06 20:41:33 [http-nio-8080-exec-3] DEBUG c.e.c.service.UserService - Getting current user: sarwar@gamil.com
+2025-11-06 20:41:33 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:41:33 [http-nio-8080-exec-3] INFO  c.e.c.service.ContactService - Creating contact for user: 3
+2025-11-06 20:41:33 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        contacts
+        (created_at, first_name, last_name, title, updated_at, user_id) 
+    values
+        (?, ?, ?, ?, ?, ?)
+2025-11-06 20:41:33 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        contact_emails
+        (contact_id, email, label) 
+    values
+        (?, ?, ?)
+2025-11-06 20:41:33 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        contact_emails
+        (contact_id, email, label) 
+    values
+        (?, ?, ?)
+2025-11-06 20:41:33 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        contact_phones
+        (contact_id, label, phone_number) 
+    values
+        (?, ?, ?)
+2025-11-06 20:41:33 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        contact_phones
+        (contact_id, label, phone_number) 
+    values
+        (?, ?, ?)
+2025-11-06 20:41:33 [http-nio-8080-exec-3] INFO  c.e.c.service.ContactService - Contact created successfully with ID: 13
+2025-11-06 20:41:34 [http-nio-8080-exec-5] DEBUG o.s.security.web.FilterChainProxy - Securing GET /contacts?page=0&size=10
+2025-11-06 20:41:34 [http-nio-8080-exec-5] DEBUG c.e.c.s.UserDetailsServiceImpl - Loading user by username: sarwar@gamil.com
+2025-11-06 20:41:34 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:41:34 [http-nio-8080-exec-5] DEBUG c.e.c.s.UserDetailsServiceImpl - User loaded successfully: sarwar@gamil.com
+2025-11-06 20:41:34 [http-nio-8080-exec-5] DEBUG c.e.c.s.JwtAuthenticationFilter - User authenticated: sarwar@gamil.com
+2025-11-06 20:41:34 [http-nio-8080-exec-5] DEBUG o.s.security.web.FilterChainProxy - Secured GET /contacts?page=0&size=10
+2025-11-06 20:41:34 [http-nio-8080-exec-5] INFO  c.e.c.controller.ContactController - Get all contacts request received - page: 0, size: 10
+2025-11-06 20:41:34 [http-nio-8080-exec-5] DEBUG c.e.c.service.UserService - Getting current user: sarwar@gamil.com
+2025-11-06 20:41:34 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:41:34 [http-nio-8080-exec-5] INFO  c.e.c.service.ContactService - Fetching all contacts for user: 3
+2025-11-06 20:41:34 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    select
+        top (?) c1_0.id,
+        c1_0.created_at,
+        c1_0.first_name,
+        c1_0.last_name,
+        c1_0.title,
+        c1_0.updated_at,
+        c1_0.user_id 
+    from
+        contacts c1_0 
+    left join
+        users u1_0 
+            on u1_0.id=c1_0.user_id 
+    where
+        u1_0.id=? 
+    order by
+        c1_0.first_name
+2025-11-06 20:41:34 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:41:34 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:41:57 [http-nio-8080-exec-4] DEBUG o.s.security.web.FilterChainProxy - Securing GET /contacts?page=0&size=10
+2025-11-06 20:41:57 [http-nio-8080-exec-4] DEBUG c.e.c.s.UserDetailsServiceImpl - Loading user by username: sarwar@gamil.com
+2025-11-06 20:41:57 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:41:57 [http-nio-8080-exec-4] DEBUG c.e.c.s.UserDetailsServiceImpl - User loaded successfully: sarwar@gamil.com
+2025-11-06 20:41:58 [http-nio-8080-exec-4] DEBUG c.e.c.s.JwtAuthenticationFilter - User authenticated: sarwar@gamil.com
+2025-11-06 20:41:58 [http-nio-8080-exec-4] DEBUG o.s.security.web.FilterChainProxy - Secured GET /contacts?page=0&size=10
+2025-11-06 20:41:58 [http-nio-8080-exec-4] INFO  c.e.c.controller.ContactController - Get all contacts request received - page: 0, size: 10
+2025-11-06 20:41:58 [http-nio-8080-exec-4] DEBUG c.e.c.service.UserService - Getting current user: sarwar@gamil.com
+2025-11-06 20:41:58 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:41:58 [http-nio-8080-exec-4] INFO  c.e.c.service.ContactService - Fetching all contacts for user: 3
+2025-11-06 20:41:58 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        top (?) c1_0.id,
+        c1_0.created_at,
+        c1_0.first_name,
+        c1_0.last_name,
+        c1_0.title,
+        c1_0.updated_at,
+        c1_0.user_id 
+    from
+        contacts c1_0 
+    left join
+        users u1_0 
+            on u1_0.id=c1_0.user_id 
+    where
+        u1_0.id=? 
+    order by
+        c1_0.first_name
+2025-11-06 20:41:58 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:41:58 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:41:58 [http-nio-8080-exec-6] DEBUG o.s.security.web.FilterChainProxy - Securing GET /contacts?page=0&size=10
+2025-11-06 20:41:58 [http-nio-8080-exec-6] DEBUG c.e.c.s.UserDetailsServiceImpl - Loading user by username: sarwar@gamil.com
+2025-11-06 20:41:58 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:41:58 [http-nio-8080-exec-6] DEBUG c.e.c.s.UserDetailsServiceImpl - User loaded successfully: sarwar@gamil.com
+2025-11-06 20:41:58 [http-nio-8080-exec-6] DEBUG c.e.c.s.JwtAuthenticationFilter - User authenticated: sarwar@gamil.com
+2025-11-06 20:41:58 [http-nio-8080-exec-6] DEBUG o.s.security.web.FilterChainProxy - Secured GET /contacts?page=0&size=10
+2025-11-06 20:41:58 [http-nio-8080-exec-6] INFO  c.e.c.controller.ContactController - Get all contacts request received - page: 0, size: 10
+2025-11-06 20:41:58 [http-nio-8080-exec-6] DEBUG c.e.c.service.UserService - Getting current user: sarwar@gamil.com
+2025-11-06 20:41:58 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:41:58 [http-nio-8080-exec-6] INFO  c.e.c.service.ContactService - Fetching all contacts for user: 3
+2025-11-06 20:41:58 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        top (?) c1_0.id,
+        c1_0.created_at,
+        c1_0.first_name,
+        c1_0.last_name,
+        c1_0.title,
+        c1_0.updated_at,
+        c1_0.user_id 
+    from
+        contacts c1_0 
+    left join
+        users u1_0 
+            on u1_0.id=c1_0.user_id 
+    where
+        u1_0.id=? 
+    order by
+        c1_0.first_name
+2025-11-06 20:41:58 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:41:58 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:42:40 [http-nio-8080-exec-7] DEBUG o.s.security.web.FilterChainProxy - Securing OPTIONS /contacts/export/excel
+2025-11-06 20:42:40 [http-nio-8080-exec-10] DEBUG o.s.security.web.FilterChainProxy - Securing GET /contacts/export/excel
+2025-11-06 20:42:40 [http-nio-8080-exec-10] DEBUG c.e.c.s.UserDetailsServiceImpl - Loading user by username: sarwar@gamil.com
+2025-11-06 20:42:40 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:42:40 [http-nio-8080-exec-10] DEBUG c.e.c.s.UserDetailsServiceImpl - User loaded successfully: sarwar@gamil.com
+2025-11-06 20:42:40 [http-nio-8080-exec-10] DEBUG c.e.c.s.JwtAuthenticationFilter - User authenticated: sarwar@gamil.com
+2025-11-06 20:42:40 [http-nio-8080-exec-10] DEBUG o.s.security.web.FilterChainProxy - Secured GET /contacts/export/excel
+2025-11-06 20:42:40 [http-nio-8080-exec-10] INFO  c.e.c.controller.ContactController - Export contacts to Excel request received
+2025-11-06 20:42:40 [http-nio-8080-exec-10] DEBUG c.e.c.service.UserService - Getting current user: sarwar@gamil.com
+2025-11-06 20:42:40 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:42:40 [http-nio-8080-exec-10] INFO  c.e.c.service.ExportImportService - Exporting contacts to Excel for user: 3
+2025-11-06 20:42:40 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    select
+        c1_0.id,
+        c1_0.created_at,
+        c1_0.first_name,
+        c1_0.last_name,
+        c1_0.title,
+        c1_0.updated_at,
+        c1_0.user_id 
+    from
+        contacts c1_0 
+    left join
+        users u1_0 
+            on u1_0.id=c1_0.user_id 
+    where
+        u1_0.id=?
+2025-11-06 20:42:41 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:42:41 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:42:42 [http-nio-8080-exec-10] INFO  c.e.c.service.ExportImportService - Exported 1 contacts to Excel
+2025-11-06 20:44:00 [http-nio-8080-exec-1] DEBUG o.s.security.web.FilterChainProxy - Securing OPTIONS /contacts/search?query=aed&page=0&size=10
+2025-11-06 20:44:00 [http-nio-8080-exec-2] DEBUG o.s.security.web.FilterChainProxy - Securing GET /contacts/search?query=aed&page=0&size=10
+2025-11-06 20:44:00 [http-nio-8080-exec-2] DEBUG c.e.c.s.UserDetailsServiceImpl - Loading user by username: sarwar@gamil.com
+2025-11-06 20:44:00 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:44:00 [http-nio-8080-exec-2] DEBUG c.e.c.s.UserDetailsServiceImpl - User loaded successfully: sarwar@gamil.com
+2025-11-06 20:44:00 [http-nio-8080-exec-2] DEBUG c.e.c.s.JwtAuthenticationFilter - User authenticated: sarwar@gamil.com
+2025-11-06 20:44:00 [http-nio-8080-exec-2] DEBUG o.s.security.web.FilterChainProxy - Secured GET /contacts/search?query=aed&page=0&size=10
+2025-11-06 20:44:00 [http-nio-8080-exec-2] INFO  c.e.c.controller.ContactController - Search contacts request received - query: aed, page: 0, size: 10
+2025-11-06 20:44:00 [http-nio-8080-exec-2] DEBUG c.e.c.service.UserService - Getting current user: sarwar@gamil.com
+2025-11-06 20:44:00 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:44:00 [http-nio-8080-exec-2] INFO  c.e.c.service.ContactService - Searching contacts for user: 3 with query: aed
+2025-11-06 20:44:00 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        top (?) c1_0.id,
+        c1_0.created_at,
+        c1_0.first_name,
+        c1_0.last_name,
+        c1_0.title,
+        c1_0.updated_at,
+        c1_0.user_id 
+    from
+        contacts c1_0 
+    where
+        c1_0.user_id=? 
+        and (
+            lower(c1_0.first_name) like lower(('%'+?+'%')) 
+            or lower(c1_0.last_name) like lower(('%'+?+'%'))
+        ) 
+    order by
+        c1_0.first_name
+2025-11-06 20:44:10 [http-nio-8080-exec-3] DEBUG o.s.security.web.FilterChainProxy - Securing GET /contacts?page=0&size=10
+2025-11-06 20:44:10 [http-nio-8080-exec-3] DEBUG c.e.c.s.UserDetailsServiceImpl - Loading user by username: sarwar@gamil.com
+2025-11-06 20:44:10 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:44:10 [http-nio-8080-exec-3] DEBUG c.e.c.s.UserDetailsServiceImpl - User loaded successfully: sarwar@gamil.com
+2025-11-06 20:44:10 [http-nio-8080-exec-3] DEBUG c.e.c.s.JwtAuthenticationFilter - User authenticated: sarwar@gamil.com
+2025-11-06 20:44:10 [http-nio-8080-exec-3] DEBUG o.s.security.web.FilterChainProxy - Secured GET /contacts?page=0&size=10
+2025-11-06 20:44:10 [http-nio-8080-exec-3] INFO  c.e.c.controller.ContactController - Get all contacts request received - page: 0, size: 10
+2025-11-06 20:44:10 [http-nio-8080-exec-3] DEBUG c.e.c.service.UserService - Getting current user: sarwar@gamil.com
+2025-11-06 20:44:10 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:44:10 [http-nio-8080-exec-3] INFO  c.e.c.service.ContactService - Fetching all contacts for user: 3
+2025-11-06 20:44:10 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    select
+        top (?) c1_0.id,
+        c1_0.created_at,
+        c1_0.first_name,
+        c1_0.last_name,
+        c1_0.title,
+        c1_0.updated_at,
+        c1_0.user_id 
+    from
+        contacts c1_0 
+    left join
+        users u1_0 
+            on u1_0.id=c1_0.user_id 
+    where
+        u1_0.id=? 
+    order by
+        c1_0.first_name
+2025-11-06 20:44:10 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:44:10 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:48:20 [http-nio-8080-exec-4] DEBUG o.s.security.web.FilterChainProxy - Securing OPTIONS /contacts/import/excel
+2025-11-06 20:48:20 [http-nio-8080-exec-6] DEBUG o.s.security.web.FilterChainProxy - Securing POST /contacts/import/excel
+2025-11-06 20:48:20 [http-nio-8080-exec-6] DEBUG c.e.c.s.UserDetailsServiceImpl - Loading user by username: sarwar@gamil.com
+2025-11-06 20:48:20 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:48:20 [http-nio-8080-exec-6] DEBUG c.e.c.s.UserDetailsServiceImpl - User loaded successfully: sarwar@gamil.com
+2025-11-06 20:48:20 [http-nio-8080-exec-6] DEBUG c.e.c.s.JwtAuthenticationFilter - User authenticated: sarwar@gamil.com
+2025-11-06 20:48:20 [http-nio-8080-exec-6] DEBUG o.s.security.web.FilterChainProxy - Secured POST /contacts/import/excel
+2025-11-06 20:48:20 [http-nio-8080-exec-6] INFO  c.e.c.controller.ContactController - Import contacts from Excel request received
+2025-11-06 20:48:20 [http-nio-8080-exec-6] DEBUG c.e.c.service.UserService - Getting current user: sarwar@gamil.com
+2025-11-06 20:48:20 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:48:20 [http-nio-8080-exec-6] INFO  c.e.c.service.ExportImportService - Importing contacts from Excel for user: 3
+2025-11-06 20:48:21 [http-nio-8080-exec-6] DEBUG c.e.c.service.UserService - Getting current user: sarwar@gamil.com
+2025-11-06 20:48:21 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:48:21 [http-nio-8080-exec-6] INFO  c.e.c.service.ContactService - Creating contact for user: 3
+2025-11-06 20:48:21 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        contacts
+        (created_at, first_name, last_name, title, updated_at, user_id) 
+    values
+        (?, ?, ?, ?, ?, ?)
+2025-11-06 20:48:21 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        contact_emails
+        (contact_id, email, label) 
+    values
+        (?, ?, ?)
+2025-11-06 20:48:21 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        contact_emails
+        (contact_id, email, label) 
+    values
+        (?, ?, ?)
+2025-11-06 20:48:21 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        contact_phones
+        (contact_id, label, phone_number) 
+    values
+        (?, ?, ?)
+2025-11-06 20:48:21 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        contact_phones
+        (contact_id, label, phone_number) 
+    values
+        (?, ?, ?)
+2025-11-06 20:48:21 [http-nio-8080-exec-6] INFO  c.e.c.service.ContactService - Contact created successfully with ID: 14
+2025-11-06 20:48:21 [http-nio-8080-exec-6] DEBUG c.e.c.service.UserService - Getting current user: sarwar@gamil.com
+2025-11-06 20:48:21 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:48:21 [http-nio-8080-exec-6] INFO  c.e.c.service.ContactService - Creating contact for user: 3
+2025-11-06 20:48:21 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        contacts
+        (created_at, first_name, last_name, title, updated_at, user_id) 
+    values
+        (?, ?, ?, ?, ?, ?)
+2025-11-06 20:48:21 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        contact_emails
+        (contact_id, email, label) 
+    values
+        (?, ?, ?)
+2025-11-06 20:48:21 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        contact_phones
+        (contact_id, label, phone_number) 
+    values
+        (?, ?, ?)
+2025-11-06 20:48:21 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        contact_phones
+        (contact_id, label, phone_number) 
+    values
+        (?, ?, ?)
+2025-11-06 20:48:21 [http-nio-8080-exec-6] INFO  c.e.c.service.ContactService - Contact created successfully with ID: 15
+2025-11-06 20:48:21 [http-nio-8080-exec-6] INFO  c.e.c.service.ExportImportService - Imported 2 contacts from Excel
+2025-11-06 20:48:21 [http-nio-8080-exec-7] DEBUG o.s.security.web.FilterChainProxy - Securing GET /contacts?page=0&size=10
+2025-11-06 20:48:21 [http-nio-8080-exec-7] DEBUG c.e.c.s.UserDetailsServiceImpl - Loading user by username: sarwar@gamil.com
+2025-11-06 20:48:21 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:48:21 [http-nio-8080-exec-7] DEBUG c.e.c.s.UserDetailsServiceImpl - User loaded successfully: sarwar@gamil.com
+2025-11-06 20:48:21 [http-nio-8080-exec-7] DEBUG c.e.c.s.JwtAuthenticationFilter - User authenticated: sarwar@gamil.com
+2025-11-06 20:48:21 [http-nio-8080-exec-7] DEBUG o.s.security.web.FilterChainProxy - Secured GET /contacts?page=0&size=10
+2025-11-06 20:48:21 [http-nio-8080-exec-7] INFO  c.e.c.controller.ContactController - Get all contacts request received - page: 0, size: 10
+2025-11-06 20:48:21 [http-nio-8080-exec-7] DEBUG c.e.c.service.UserService - Getting current user: sarwar@gamil.com
+2025-11-06 20:48:21 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:48:21 [http-nio-8080-exec-7] INFO  c.e.c.service.ContactService - Fetching all contacts for user: 3
+2025-11-06 20:48:21 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL - 
+    select
+        top (?) c1_0.id,
+        c1_0.created_at,
+        c1_0.first_name,
+        c1_0.last_name,
+        c1_0.title,
+        c1_0.updated_at,
+        c1_0.user_id 
+    from
+        contacts c1_0 
+    left join
+        users u1_0 
+            on u1_0.id=c1_0.user_id 
+    where
+        u1_0.id=? 
+    order by
+        c1_0.first_name
+2025-11-06 20:48:21 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:48:21 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:48:21 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:48:21 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:48:21 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:48:21 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:48:54 [http-nio-8080-exec-10] DEBUG o.s.security.web.FilterChainProxy - Securing OPTIONS /contacts/search?query=saad&page=0&size=10
+2025-11-06 20:48:54 [http-nio-8080-exec-9] DEBUG o.s.security.web.FilterChainProxy - Securing GET /contacts/search?query=saad&page=0&size=10
+2025-11-06 20:48:54 [http-nio-8080-exec-9] DEBUG c.e.c.s.UserDetailsServiceImpl - Loading user by username: sarwar@gamil.com
+2025-11-06 20:48:54 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:48:54 [http-nio-8080-exec-9] DEBUG c.e.c.s.UserDetailsServiceImpl - User loaded successfully: sarwar@gamil.com
+2025-11-06 20:48:54 [http-nio-8080-exec-9] DEBUG c.e.c.s.JwtAuthenticationFilter - User authenticated: sarwar@gamil.com
+2025-11-06 20:48:54 [http-nio-8080-exec-9] DEBUG o.s.security.web.FilterChainProxy - Secured GET /contacts/search?query=saad&page=0&size=10
+2025-11-06 20:48:54 [http-nio-8080-exec-9] INFO  c.e.c.controller.ContactController - Search contacts request received - query: saad, page: 0, size: 10
+2025-11-06 20:48:54 [http-nio-8080-exec-9] DEBUG c.e.c.service.UserService - Getting current user: sarwar@gamil.com
+2025-11-06 20:48:54 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:48:54 [http-nio-8080-exec-9] INFO  c.e.c.service.ContactService - Searching contacts for user: 3 with query: saad
+2025-11-06 20:48:54 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL - 
+    select
+        top (?) c1_0.id,
+        c1_0.created_at,
+        c1_0.first_name,
+        c1_0.last_name,
+        c1_0.title,
+        c1_0.updated_at,
+        c1_0.user_id 
+    from
+        contacts c1_0 
+    where
+        c1_0.user_id=? 
+        and (
+            lower(c1_0.first_name) like lower(('%'+?+'%')) 
+            or lower(c1_0.last_name) like lower(('%'+?+'%'))
+        ) 
+    order by
+        c1_0.first_name
+2025-11-06 20:48:54 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:48:54 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:48:58 [http-nio-8080-exec-8] DEBUG o.s.security.web.FilterChainProxy - Securing GET /users/profile
+2025-11-06 20:48:58 [http-nio-8080-exec-8] DEBUG c.e.c.s.UserDetailsServiceImpl - Loading user by username: sarwar@gamil.com
+2025-11-06 20:48:58 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:48:58 [http-nio-8080-exec-8] DEBUG c.e.c.s.UserDetailsServiceImpl - User loaded successfully: sarwar@gamil.com
+2025-11-06 20:48:58 [http-nio-8080-exec-8] DEBUG c.e.c.s.JwtAuthenticationFilter - User authenticated: sarwar@gamil.com
+2025-11-06 20:48:58 [http-nio-8080-exec-8] DEBUG o.s.security.web.FilterChainProxy - Secured GET /users/profile
+2025-11-06 20:48:58 [http-nio-8080-exec-8] INFO  c.e.c.controller.UserController - Get current user profile request received
+2025-11-06 20:48:58 [http-nio-8080-exec-8] DEBUG c.e.c.service.UserService - Getting current user: sarwar@gamil.com
+2025-11-06 20:48:58 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:48:58 [http-nio-8080-exec-8] INFO  c.e.c.service.UserService - Fetching profile for user: 3
+2025-11-06 20:48:58 [http-nio-8080-exec-1] DEBUG o.s.security.web.FilterChainProxy - Securing GET /users/profile
+2025-11-06 20:48:58 [http-nio-8080-exec-1] DEBUG c.e.c.s.UserDetailsServiceImpl - Loading user by username: sarwar@gamil.com
+2025-11-06 20:48:58 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:48:58 [http-nio-8080-exec-1] DEBUG c.e.c.s.UserDetailsServiceImpl - User loaded successfully: sarwar@gamil.com
+2025-11-06 20:48:58 [http-nio-8080-exec-1] DEBUG c.e.c.s.JwtAuthenticationFilter - User authenticated: sarwar@gamil.com
+2025-11-06 20:48:58 [http-nio-8080-exec-1] DEBUG o.s.security.web.FilterChainProxy - Secured GET /users/profile
+2025-11-06 20:48:58 [http-nio-8080-exec-1] INFO  c.e.c.controller.UserController - Get current user profile request received
+2025-11-06 20:48:58 [http-nio-8080-exec-1] DEBUG c.e.c.service.UserService - Getting current user: sarwar@gamil.com
+2025-11-06 20:48:58 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:48:58 [http-nio-8080-exec-1] INFO  c.e.c.service.UserService - Fetching profile for user: 3
+2025-11-06 20:49:00 [http-nio-8080-exec-2] DEBUG o.s.security.web.FilterChainProxy - Securing GET /contacts?page=0&size=10
+2025-11-06 20:49:00 [http-nio-8080-exec-2] DEBUG c.e.c.s.UserDetailsServiceImpl - Loading user by username: sarwar@gamil.com
+2025-11-06 20:49:00 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:49:00 [http-nio-8080-exec-2] DEBUG c.e.c.s.UserDetailsServiceImpl - User loaded successfully: sarwar@gamil.com
+2025-11-06 20:49:00 [http-nio-8080-exec-2] DEBUG c.e.c.s.JwtAuthenticationFilter - User authenticated: sarwar@gamil.com
+2025-11-06 20:49:00 [http-nio-8080-exec-2] DEBUG o.s.security.web.FilterChainProxy - Secured GET /contacts?page=0&size=10
+2025-11-06 20:49:00 [http-nio-8080-exec-2] INFO  c.e.c.controller.ContactController - Get all contacts request received - page: 0, size: 10
+2025-11-06 20:49:00 [http-nio-8080-exec-2] DEBUG c.e.c.service.UserService - Getting current user: sarwar@gamil.com
+2025-11-06 20:49:00 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:49:00 [http-nio-8080-exec-2] INFO  c.e.c.service.ContactService - Fetching all contacts for user: 3
+2025-11-06 20:49:00 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        top (?) c1_0.id,
+        c1_0.created_at,
+        c1_0.first_name,
+        c1_0.last_name,
+        c1_0.title,
+        c1_0.updated_at,
+        c1_0.user_id 
+    from
+        contacts c1_0 
+    left join
+        users u1_0 
+            on u1_0.id=c1_0.user_id 
+    where
+        u1_0.id=? 
+    order by
+        c1_0.first_name
+2025-11-06 20:49:00 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:49:00 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:49:00 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:49:00 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:49:00 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:49:00 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:49:00 [http-nio-8080-exec-3] DEBUG o.s.security.web.FilterChainProxy - Securing GET /contacts?page=0&size=10
+2025-11-06 20:49:00 [http-nio-8080-exec-3] DEBUG c.e.c.s.UserDetailsServiceImpl - Loading user by username: sarwar@gamil.com
+2025-11-06 20:49:00 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:49:00 [http-nio-8080-exec-3] DEBUG c.e.c.s.UserDetailsServiceImpl - User loaded successfully: sarwar@gamil.com
+2025-11-06 20:49:00 [http-nio-8080-exec-3] DEBUG c.e.c.s.JwtAuthenticationFilter - User authenticated: sarwar@gamil.com
+2025-11-06 20:49:00 [http-nio-8080-exec-3] DEBUG o.s.security.web.FilterChainProxy - Secured GET /contacts?page=0&size=10
+2025-11-06 20:49:00 [http-nio-8080-exec-3] INFO  c.e.c.controller.ContactController - Get all contacts request received - page: 0, size: 10
+2025-11-06 20:49:00 [http-nio-8080-exec-3] DEBUG c.e.c.service.UserService - Getting current user: sarwar@gamil.com
+2025-11-06 20:49:00 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:49:00 [http-nio-8080-exec-3] INFO  c.e.c.service.ContactService - Fetching all contacts for user: 3
+2025-11-06 20:49:00 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    select
+        top (?) c1_0.id,
+        c1_0.created_at,
+        c1_0.first_name,
+        c1_0.last_name,
+        c1_0.title,
+        c1_0.updated_at,
+        c1_0.user_id 
+    from
+        contacts c1_0 
+    left join
+        users u1_0 
+            on u1_0.id=c1_0.user_id 
+    where
+        u1_0.id=? 
+    order by
+        c1_0.first_name
+2025-11-06 20:49:00 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:49:00 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:49:00 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:49:00 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:49:00 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:49:00 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:50:24 [http-nio-8080-exec-6] DEBUG o.s.security.web.FilterChainProxy - Securing GET /users/profile
+2025-11-06 20:50:24 [http-nio-8080-exec-6] DEBUG c.e.c.s.UserDetailsServiceImpl - Loading user by username: sarwar@gamil.com
+2025-11-06 20:50:24 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:50:24 [http-nio-8080-exec-6] DEBUG c.e.c.s.UserDetailsServiceImpl - User loaded successfully: sarwar@gamil.com
+2025-11-06 20:50:24 [http-nio-8080-exec-6] DEBUG c.e.c.s.JwtAuthenticationFilter - User authenticated: sarwar@gamil.com
+2025-11-06 20:50:24 [http-nio-8080-exec-6] DEBUG o.s.security.web.FilterChainProxy - Secured GET /users/profile
+2025-11-06 20:50:24 [http-nio-8080-exec-6] INFO  c.e.c.controller.UserController - Get current user profile request received
+2025-11-06 20:50:24 [http-nio-8080-exec-6] DEBUG c.e.c.service.UserService - Getting current user: sarwar@gamil.com
+2025-11-06 20:50:24 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:50:24 [http-nio-8080-exec-6] INFO  c.e.c.service.UserService - Fetching profile for user: 3
+2025-11-06 20:50:24 [http-nio-8080-exec-7] DEBUG o.s.security.web.FilterChainProxy - Securing GET /users/profile
+2025-11-06 20:50:24 [http-nio-8080-exec-7] DEBUG c.e.c.s.UserDetailsServiceImpl - Loading user by username: sarwar@gamil.com
+2025-11-06 20:50:24 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:50:24 [http-nio-8080-exec-7] DEBUG c.e.c.s.UserDetailsServiceImpl - User loaded successfully: sarwar@gamil.com
+2025-11-06 20:50:24 [http-nio-8080-exec-7] DEBUG c.e.c.s.JwtAuthenticationFilter - User authenticated: sarwar@gamil.com
+2025-11-06 20:50:24 [http-nio-8080-exec-7] DEBUG o.s.security.web.FilterChainProxy - Secured GET /users/profile
+2025-11-06 20:50:24 [http-nio-8080-exec-7] INFO  c.e.c.controller.UserController - Get current user profile request received
+2025-11-06 20:50:24 [http-nio-8080-exec-7] DEBUG c.e.c.service.UserService - Getting current user: sarwar@gamil.com
+2025-11-06 20:50:24 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:50:24 [http-nio-8080-exec-7] INFO  c.e.c.service.UserService - Fetching profile for user: 3
+2025-11-06 20:50:57 [http-nio-8080-exec-10] DEBUG o.s.security.web.FilterChainProxy - Securing GET /contacts?page=0&size=10
+2025-11-06 20:50:57 [http-nio-8080-exec-10] DEBUG c.e.c.s.UserDetailsServiceImpl - Loading user by username: sarwar@gamil.com
+2025-11-06 20:50:57 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:50:57 [http-nio-8080-exec-10] DEBUG c.e.c.s.UserDetailsServiceImpl - User loaded successfully: sarwar@gamil.com
+2025-11-06 20:50:57 [http-nio-8080-exec-10] DEBUG c.e.c.s.JwtAuthenticationFilter - User authenticated: sarwar@gamil.com
+2025-11-06 20:50:57 [http-nio-8080-exec-10] DEBUG o.s.security.web.FilterChainProxy - Secured GET /contacts?page=0&size=10
+2025-11-06 20:50:57 [http-nio-8080-exec-10] INFO  c.e.c.controller.ContactController - Get all contacts request received - page: 0, size: 10
+2025-11-06 20:50:57 [http-nio-8080-exec-10] DEBUG c.e.c.service.UserService - Getting current user: sarwar@gamil.com
+2025-11-06 20:50:57 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:50:57 [http-nio-8080-exec-10] INFO  c.e.c.service.ContactService - Fetching all contacts for user: 3
+2025-11-06 20:50:57 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    select
+        top (?) c1_0.id,
+        c1_0.created_at,
+        c1_0.first_name,
+        c1_0.last_name,
+        c1_0.title,
+        c1_0.updated_at,
+        c1_0.user_id 
+    from
+        contacts c1_0 
+    left join
+        users u1_0 
+            on u1_0.id=c1_0.user_id 
+    where
+        u1_0.id=? 
+    order by
+        c1_0.first_name
+2025-11-06 20:50:57 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:50:57 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:50:57 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:50:57 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:50:57 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:50:57 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:50:57 [http-nio-8080-exec-9] DEBUG o.s.security.web.FilterChainProxy - Securing GET /contacts?page=0&size=10
+2025-11-06 20:50:57 [http-nio-8080-exec-9] DEBUG c.e.c.s.UserDetailsServiceImpl - Loading user by username: sarwar@gamil.com
+2025-11-06 20:50:57 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:50:57 [http-nio-8080-exec-9] DEBUG c.e.c.s.UserDetailsServiceImpl - User loaded successfully: sarwar@gamil.com
+2025-11-06 20:50:57 [http-nio-8080-exec-9] DEBUG c.e.c.s.JwtAuthenticationFilter - User authenticated: sarwar@gamil.com
+2025-11-06 20:50:57 [http-nio-8080-exec-9] DEBUG o.s.security.web.FilterChainProxy - Secured GET /contacts?page=0&size=10
+2025-11-06 20:50:57 [http-nio-8080-exec-9] INFO  c.e.c.controller.ContactController - Get all contacts request received - page: 0, size: 10
+2025-11-06 20:50:57 [http-nio-8080-exec-9] DEBUG c.e.c.service.UserService - Getting current user: sarwar@gamil.com
+2025-11-06 20:50:57 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:50:57 [http-nio-8080-exec-9] INFO  c.e.c.service.ContactService - Fetching all contacts for user: 3
+2025-11-06 20:50:57 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL - 
+    select
+        top (?) c1_0.id,
+        c1_0.created_at,
+        c1_0.first_name,
+        c1_0.last_name,
+        c1_0.title,
+        c1_0.updated_at,
+        c1_0.user_id 
+    from
+        contacts c1_0 
+    left join
+        users u1_0 
+            on u1_0.id=c1_0.user_id 
+    where
+        u1_0.id=? 
+    order by
+        c1_0.first_name
+2025-11-06 20:50:57 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:50:57 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:50:57 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:50:57 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:50:57 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:50:57 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:52:25 [http-nio-8080-exec-2] DEBUG o.s.security.web.FilterChainProxy - Securing POST /contacts
+2025-11-06 20:52:25 [http-nio-8080-exec-2] DEBUG c.e.c.s.UserDetailsServiceImpl - Loading user by username: sarwar@gamil.com
+2025-11-06 20:52:25 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:52:25 [http-nio-8080-exec-2] DEBUG c.e.c.s.UserDetailsServiceImpl - User loaded successfully: sarwar@gamil.com
+2025-11-06 20:52:25 [http-nio-8080-exec-2] DEBUG c.e.c.s.JwtAuthenticationFilter - User authenticated: sarwar@gamil.com
+2025-11-06 20:52:25 [http-nio-8080-exec-2] DEBUG o.s.security.web.FilterChainProxy - Secured POST /contacts
+2025-11-06 20:52:25 [http-nio-8080-exec-2] INFO  c.e.c.controller.ContactController - Create contact request received
+2025-11-06 20:52:25 [http-nio-8080-exec-2] DEBUG c.e.c.service.UserService - Getting current user: sarwar@gamil.com
+2025-11-06 20:52:25 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:52:25 [http-nio-8080-exec-2] INFO  c.e.c.service.ContactService - Creating contact for user: 3
+2025-11-06 20:52:25 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        contacts
+        (created_at, first_name, last_name, title, updated_at, user_id) 
+    values
+        (?, ?, ?, ?, ?, ?)
+2025-11-06 20:52:25 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        contact_emails
+        (contact_id, email, label) 
+    values
+        (?, ?, ?)
+2025-11-06 20:52:25 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        contact_phones
+        (contact_id, label, phone_number) 
+    values
+        (?, ?, ?)
+2025-11-06 20:52:25 [http-nio-8080-exec-2] INFO  c.e.c.service.ContactService - Contact created successfully with ID: 16
+2025-11-06 20:52:25 [http-nio-8080-exec-3] DEBUG o.s.security.web.FilterChainProxy - Securing GET /contacts?page=0&size=10
+2025-11-06 20:52:25 [http-nio-8080-exec-3] DEBUG c.e.c.s.UserDetailsServiceImpl - Loading user by username: sarwar@gamil.com
+2025-11-06 20:52:25 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:52:25 [http-nio-8080-exec-3] DEBUG c.e.c.s.UserDetailsServiceImpl - User loaded successfully: sarwar@gamil.com
+2025-11-06 20:52:25 [http-nio-8080-exec-3] DEBUG c.e.c.s.JwtAuthenticationFilter - User authenticated: sarwar@gamil.com
+2025-11-06 20:52:25 [http-nio-8080-exec-3] DEBUG o.s.security.web.FilterChainProxy - Secured GET /contacts?page=0&size=10
+2025-11-06 20:52:25 [http-nio-8080-exec-3] INFO  c.e.c.controller.ContactController - Get all contacts request received - page: 0, size: 10
+2025-11-06 20:52:25 [http-nio-8080-exec-3] DEBUG c.e.c.service.UserService - Getting current user: sarwar@gamil.com
+2025-11-06 20:52:25 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:52:25 [http-nio-8080-exec-3] INFO  c.e.c.service.ContactService - Fetching all contacts for user: 3
+2025-11-06 20:52:25 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    select
+        top (?) c1_0.id,
+        c1_0.created_at,
+        c1_0.first_name,
+        c1_0.last_name,
+        c1_0.title,
+        c1_0.updated_at,
+        c1_0.user_id 
+    from
+        contacts c1_0 
+    left join
+        users u1_0 
+            on u1_0.id=c1_0.user_id 
+    where
+        u1_0.id=? 
+    order by
+        c1_0.first_name
+2025-11-06 20:52:25 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:52:25 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:52:25 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:52:25 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:52:25 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:52:26 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:52:26 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:52:26 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:53:24 [http-nio-8080-exec-4] DEBUG o.s.security.web.FilterChainProxy - Securing OPTIONS /contacts/search?query=hamza&page=0&size=10
+2025-11-06 20:53:24 [http-nio-8080-exec-5] DEBUG o.s.security.web.FilterChainProxy - Securing GET /contacts/search?query=hamza&page=0&size=10
+2025-11-06 20:53:24 [http-nio-8080-exec-5] DEBUG c.e.c.s.UserDetailsServiceImpl - Loading user by username: sarwar@gamil.com
+2025-11-06 20:53:24 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:53:24 [http-nio-8080-exec-5] DEBUG c.e.c.s.UserDetailsServiceImpl - User loaded successfully: sarwar@gamil.com
+2025-11-06 20:53:24 [http-nio-8080-exec-5] DEBUG c.e.c.s.JwtAuthenticationFilter - User authenticated: sarwar@gamil.com
+2025-11-06 20:53:24 [http-nio-8080-exec-5] DEBUG o.s.security.web.FilterChainProxy - Secured GET /contacts/search?query=hamza&page=0&size=10
+2025-11-06 20:53:24 [http-nio-8080-exec-5] INFO  c.e.c.controller.ContactController - Search contacts request received - query: hamza, page: 0, size: 10
+2025-11-06 20:53:24 [http-nio-8080-exec-5] DEBUG c.e.c.service.UserService - Getting current user: sarwar@gamil.com
+2025-11-06 20:53:24 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:53:24 [http-nio-8080-exec-5] INFO  c.e.c.service.ContactService - Searching contacts for user: 3 with query: hamza
+2025-11-06 20:53:24 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    select
+        top (?) c1_0.id,
+        c1_0.created_at,
+        c1_0.first_name,
+        c1_0.last_name,
+        c1_0.title,
+        c1_0.updated_at,
+        c1_0.user_id 
+    from
+        contacts c1_0 
+    where
+        c1_0.user_id=? 
+        and (
+            lower(c1_0.first_name) like lower(('%'+?+'%')) 
+            or lower(c1_0.last_name) like lower(('%'+?+'%'))
+        ) 
+    order by
+        c1_0.first_name
+2025-11-06 20:53:24 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:53:24 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:53:46 [http-nio-8080-exec-6] DEBUG o.s.security.web.FilterChainProxy - Securing GET /contacts?page=0&size=10
+2025-11-06 20:53:46 [http-nio-8080-exec-6] DEBUG c.e.c.s.UserDetailsServiceImpl - Loading user by username: sarwar@gamil.com
+2025-11-06 20:53:46 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:53:46 [http-nio-8080-exec-6] DEBUG c.e.c.s.UserDetailsServiceImpl - User loaded successfully: sarwar@gamil.com
+2025-11-06 20:53:46 [http-nio-8080-exec-6] DEBUG c.e.c.s.JwtAuthenticationFilter - User authenticated: sarwar@gamil.com
+2025-11-06 20:53:46 [http-nio-8080-exec-6] DEBUG o.s.security.web.FilterChainProxy - Secured GET /contacts?page=0&size=10
+2025-11-06 20:53:46 [http-nio-8080-exec-6] INFO  c.e.c.controller.ContactController - Get all contacts request received - page: 0, size: 10
+2025-11-06 20:53:46 [http-nio-8080-exec-6] DEBUG c.e.c.service.UserService - Getting current user: sarwar@gamil.com
+2025-11-06 20:53:46 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:53:46 [http-nio-8080-exec-6] INFO  c.e.c.service.ContactService - Fetching all contacts for user: 3
+2025-11-06 20:53:46 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        top (?) c1_0.id,
+        c1_0.created_at,
+        c1_0.first_name,
+        c1_0.last_name,
+        c1_0.title,
+        c1_0.updated_at,
+        c1_0.user_id 
+    from
+        contacts c1_0 
+    left join
+        users u1_0 
+            on u1_0.id=c1_0.user_id 
+    where
+        u1_0.id=? 
+    order by
+        c1_0.first_name
+2025-11-06 20:53:46 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:53:46 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:53:46 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:53:46 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:53:46 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:53:46 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:53:46 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:53:46 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:53:55 [http-nio-8080-exec-7] DEBUG o.s.security.web.FilterChainProxy - Securing POST /auth/logout
+2025-11-06 20:53:55 [http-nio-8080-exec-7] DEBUG c.e.c.s.UserDetailsServiceImpl - Loading user by username: sarwar@gamil.com
+2025-11-06 20:53:55 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:53:55 [http-nio-8080-exec-7] DEBUG c.e.c.s.UserDetailsServiceImpl - User loaded successfully: sarwar@gamil.com
+2025-11-06 20:53:55 [http-nio-8080-exec-7] DEBUG c.e.c.s.JwtAuthenticationFilter - User authenticated: sarwar@gamil.com
+2025-11-06 20:53:55 [http-nio-8080-exec-7] DEBUG o.s.security.web.FilterChainProxy - Secured POST /auth/logout
+2025-11-06 20:53:55 [http-nio-8080-exec-7] INFO  c.e.c.controller.AuthController - Logout request received
+2025-11-06 20:53:55 [http-nio-8080-exec-7] INFO  c.e.c.service.AuthService - User logout
+2025-11-06 20:53:55 [http-nio-8080-exec-7] INFO  c.e.c.service.RefreshTokenService - Revoking refresh token
+2025-11-06 20:53:55 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL - 
+    select
+        rt1_0.id,
+        rt1_0.created_at,
+        rt1_0.expiry_date,
+        rt1_0.is_revoked,
+        rt1_0.token,
+        rt1_0.user_id 
+    from
+        refresh_tokens rt1_0 
+    where
+        rt1_0.token=?
+2025-11-06 20:53:55 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL - 
+    update
+        refresh_tokens 
+    set
+        created_at=?,
+        expiry_date=?,
+        is_revoked=?,
+        token=?,
+        user_id=? 
+    where
+        id=?
+2025-11-06 20:54:19 [http-nio-8080-exec-10] DEBUG o.s.security.web.FilterChainProxy - Securing POST /auth/login
+2025-11-06 20:54:19 [http-nio-8080-exec-10] DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2025-11-06 20:54:19 [http-nio-8080-exec-10] DEBUG o.s.security.web.FilterChainProxy - Secured POST /auth/login
+2025-11-06 20:54:19 [http-nio-8080-exec-10] INFO  c.e.c.controller.AuthController - Login request received
+2025-11-06 20:54:19 [http-nio-8080-exec-10] INFO  c.e.c.service.AuthService - User login attempt
+2025-11-06 20:54:19 [http-nio-8080-exec-10] DEBUG c.e.c.s.UserDetailsServiceImpl - Loading user by username: user@example.com
+2025-11-06 20:54:19 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:54:19 [http-nio-8080-exec-10] ERROR c.e.c.s.UserDetailsServiceImpl - User not found with identifier: user@example.com
+2025-11-06 20:54:19 [http-nio-8080-exec-10] DEBUG o.s.s.a.d.DaoAuthenticationProvider - Failed to find user 'user@example.com'
+2025-11-06 20:54:19 [http-nio-8080-exec-10] DEBUG o.s.s.authentication.ProviderManager - Authentication failed with provider DaoAuthenticationProvider since Bad credentials
+2025-11-06 20:54:19 [http-nio-8080-exec-10] ERROR c.e.c.e.GlobalExceptionHandler - Bad credentials: Bad credentials
+2025-11-06 20:55:11 [http-nio-8080-exec-9] DEBUG o.s.security.web.FilterChainProxy - Securing POST /auth/login
+2025-11-06 20:55:11 [http-nio-8080-exec-9] DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2025-11-06 20:55:11 [http-nio-8080-exec-9] DEBUG o.s.security.web.FilterChainProxy - Secured POST /auth/login
+2025-11-06 20:55:11 [http-nio-8080-exec-9] INFO  c.e.c.controller.AuthController - Login request received
+2025-11-06 20:55:11 [http-nio-8080-exec-9] INFO  c.e.c.service.AuthService - User login attempt
+2025-11-06 20:55:11 [http-nio-8080-exec-9] DEBUG c.e.c.s.UserDetailsServiceImpl - Loading user by username: hamza@example.com
+2025-11-06 20:55:11 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:55:11 [http-nio-8080-exec-9] DEBUG c.e.c.s.UserDetailsServiceImpl - User loaded successfully: hamza@example.com
+2025-11-06 20:55:12 [http-nio-8080-exec-9] DEBUG o.s.s.a.d.DaoAuthenticationProvider - Authenticated user
+2025-11-06 20:55:12 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:55:12 [http-nio-8080-exec-9] DEBUG c.e.c.s.UserDetailsServiceImpl - Loading user by username: hamza@example.com
+2025-11-06 20:55:12 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:55:12 [http-nio-8080-exec-9] DEBUG c.e.c.s.UserDetailsServiceImpl - User loaded successfully: hamza@example.com
+2025-11-06 20:55:12 [http-nio-8080-exec-9] DEBUG c.e.c.service.JwtService - Generating access token for user: hamza@example.com
+2025-11-06 20:55:12 [http-nio-8080-exec-9] INFO  c.e.c.service.RefreshTokenService - Creating refresh token for user: 1
+2025-11-06 20:55:12 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL - 
+    select
+        rt1_0.id,
+        rt1_0.created_at,
+        rt1_0.expiry_date,
+        rt1_0.is_revoked,
+        rt1_0.token,
+        rt1_0.user_id 
+    from
+        refresh_tokens rt1_0 
+    left join
+        users u1_0 
+            on u1_0.id=rt1_0.user_id 
+    where
+        u1_0.id=?
+2025-11-06 20:55:12 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        refresh_tokens
+        (created_at, expiry_date, is_revoked, token, user_id) 
+    values
+        (?, ?, ?, ?, ?)
+2025-11-06 20:55:12 [http-nio-8080-exec-9] INFO  c.e.c.service.AuthService - User logged in successfully: 1
+2025-11-06 20:55:12 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL - 
+    delete 
+    from
+        refresh_tokens 
+    where
+        id=?
+2025-11-06 20:55:12 [http-nio-8080-exec-1] DEBUG o.s.security.web.FilterChainProxy - Securing GET /contacts?page=0&size=10
+2025-11-06 20:55:12 [http-nio-8080-exec-1] DEBUG c.e.c.s.UserDetailsServiceImpl - Loading user by username: hamza@example.com
+2025-11-06 20:55:12 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:55:12 [http-nio-8080-exec-1] DEBUG c.e.c.s.UserDetailsServiceImpl - User loaded successfully: hamza@example.com
+2025-11-06 20:55:12 [http-nio-8080-exec-1] DEBUG c.e.c.s.JwtAuthenticationFilter - User authenticated: hamza@example.com
+2025-11-06 20:55:12 [http-nio-8080-exec-1] DEBUG o.s.security.web.FilterChainProxy - Secured GET /contacts?page=0&size=10
+2025-11-06 20:55:12 [http-nio-8080-exec-1] INFO  c.e.c.controller.ContactController - Get all contacts request received - page: 0, size: 10
+2025-11-06 20:55:12 [http-nio-8080-exec-1] DEBUG c.e.c.service.UserService - Getting current user: hamza@example.com
+2025-11-06 20:55:12 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:55:12 [http-nio-8080-exec-1] INFO  c.e.c.service.ContactService - Fetching all contacts for user: 1
+2025-11-06 20:55:12 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        top (?) c1_0.id,
+        c1_0.created_at,
+        c1_0.first_name,
+        c1_0.last_name,
+        c1_0.title,
+        c1_0.updated_at,
+        c1_0.user_id 
+    from
+        contacts c1_0 
+    left join
+        users u1_0 
+            on u1_0.id=c1_0.user_id 
+    where
+        u1_0.id=? 
+    order by
+        c1_0.first_name
+2025-11-06 20:55:12 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        count_big(c1_0.id) 
+    from
+        contacts c1_0 
+    left join
+        users u1_0 
+            on u1_0.id=c1_0.user_id 
+    where
+        u1_0.id=?
+2025-11-06 20:55:12 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:55:12 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:55:12 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:55:12 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:55:12 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:55:12 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:55:12 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:55:12 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:55:12 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:55:12 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:55:12 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:55:12 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:55:12 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:55:12 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:55:12 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:55:12 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:55:12 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:55:12 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:55:12 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:55:12 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:55:12 [http-nio-8080-exec-8] DEBUG o.s.security.web.FilterChainProxy - Securing GET /contacts?page=0&size=10
+2025-11-06 20:55:12 [http-nio-8080-exec-8] DEBUG c.e.c.s.UserDetailsServiceImpl - Loading user by username: hamza@example.com
+2025-11-06 20:55:12 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:55:12 [http-nio-8080-exec-8] DEBUG c.e.c.s.UserDetailsServiceImpl - User loaded successfully: hamza@example.com
+2025-11-06 20:55:12 [http-nio-8080-exec-8] DEBUG c.e.c.s.JwtAuthenticationFilter - User authenticated: hamza@example.com
+2025-11-06 20:55:12 [http-nio-8080-exec-8] DEBUG o.s.security.web.FilterChainProxy - Secured GET /contacts?page=0&size=10
+2025-11-06 20:55:12 [http-nio-8080-exec-8] INFO  c.e.c.controller.ContactController - Get all contacts request received - page: 0, size: 10
+2025-11-06 20:55:12 [http-nio-8080-exec-8] DEBUG c.e.c.service.UserService - Getting current user: hamza@example.com
+2025-11-06 20:55:12 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:55:12 [http-nio-8080-exec-8] INFO  c.e.c.service.ContactService - Fetching all contacts for user: 1
+2025-11-06 20:55:12 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    select
+        top (?) c1_0.id,
+        c1_0.created_at,
+        c1_0.first_name,
+        c1_0.last_name,
+        c1_0.title,
+        c1_0.updated_at,
+        c1_0.user_id 
+    from
+        contacts c1_0 
+    left join
+        users u1_0 
+            on u1_0.id=c1_0.user_id 
+    where
+        u1_0.id=? 
+    order by
+        c1_0.first_name
+2025-11-06 20:55:12 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    select
+        count_big(c1_0.id) 
+    from
+        contacts c1_0 
+    left join
+        users u1_0 
+            on u1_0.id=c1_0.user_id 
+    where
+        u1_0.id=?
+2025-11-06 20:55:12 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:55:12 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:55:12 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:55:12 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:55:12 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:55:12 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:55:12 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:55:12 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:55:12 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:55:12 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:55:12 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:55:12 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:55:12 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:55:12 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:55:12 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:55:12 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:55:12 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:55:12 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:55:12 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:55:12 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:55:45 [http-nio-8080-exec-2] DEBUG o.s.security.web.FilterChainProxy - Securing POST /auth/logout
+2025-11-06 20:55:45 [http-nio-8080-exec-2] DEBUG c.e.c.s.UserDetailsServiceImpl - Loading user by username: hamza@example.com
+2025-11-06 20:55:45 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:55:45 [http-nio-8080-exec-2] DEBUG c.e.c.s.UserDetailsServiceImpl - User loaded successfully: hamza@example.com
+2025-11-06 20:55:45 [http-nio-8080-exec-2] DEBUG c.e.c.s.JwtAuthenticationFilter - User authenticated: hamza@example.com
+2025-11-06 20:55:45 [http-nio-8080-exec-2] DEBUG o.s.security.web.FilterChainProxy - Secured POST /auth/logout
+2025-11-06 20:55:45 [http-nio-8080-exec-2] INFO  c.e.c.controller.AuthController - Logout request received
+2025-11-06 20:55:45 [http-nio-8080-exec-2] INFO  c.e.c.service.AuthService - User logout
+2025-11-06 20:55:45 [http-nio-8080-exec-2] INFO  c.e.c.service.RefreshTokenService - Revoking refresh token
+2025-11-06 20:55:45 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        rt1_0.id,
+        rt1_0.created_at,
+        rt1_0.expiry_date,
+        rt1_0.is_revoked,
+        rt1_0.token,
+        rt1_0.user_id 
+    from
+        refresh_tokens rt1_0 
+    where
+        rt1_0.token=?
+2025-11-06 20:55:45 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    update
+        refresh_tokens 
+    set
+        created_at=?,
+        expiry_date=?,
+        is_revoked=?,
+        token=?,
+        user_id=? 
+    where
+        id=?
+2025-11-06 20:56:18 [http-nio-8080-exec-4] DEBUG o.s.security.web.FilterChainProxy - Securing POST /auth/login
+2025-11-06 20:56:18 [http-nio-8080-exec-4] DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2025-11-06 20:56:18 [http-nio-8080-exec-4] DEBUG o.s.security.web.FilterChainProxy - Secured POST /auth/login
+2025-11-06 20:56:18 [http-nio-8080-exec-4] INFO  c.e.c.controller.AuthController - Login request received
+2025-11-06 20:56:18 [http-nio-8080-exec-4] INFO  c.e.c.service.AuthService - User login attempt
+2025-11-06 20:56:18 [http-nio-8080-exec-4] DEBUG c.e.c.s.UserDetailsServiceImpl - Loading user by username: sarwar@gamil.com
+2025-11-06 20:56:18 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:56:18 [http-nio-8080-exec-4] DEBUG c.e.c.s.UserDetailsServiceImpl - User loaded successfully: sarwar@gamil.com
+2025-11-06 20:56:18 [http-nio-8080-exec-4] DEBUG o.s.s.a.d.DaoAuthenticationProvider - Authenticated user
+2025-11-06 20:56:18 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:56:18 [http-nio-8080-exec-4] DEBUG c.e.c.s.UserDetailsServiceImpl - Loading user by username: sarwar@gamil.com
+2025-11-06 20:56:18 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:56:18 [http-nio-8080-exec-4] DEBUG c.e.c.s.UserDetailsServiceImpl - User loaded successfully: sarwar@gamil.com
+2025-11-06 20:56:18 [http-nio-8080-exec-4] DEBUG c.e.c.service.JwtService - Generating access token for user: sarwar@gamil.com
+2025-11-06 20:56:18 [http-nio-8080-exec-4] INFO  c.e.c.service.RefreshTokenService - Creating refresh token for user: 3
+2025-11-06 20:56:18 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        rt1_0.id,
+        rt1_0.created_at,
+        rt1_0.expiry_date,
+        rt1_0.is_revoked,
+        rt1_0.token,
+        rt1_0.user_id 
+    from
+        refresh_tokens rt1_0 
+    left join
+        users u1_0 
+            on u1_0.id=rt1_0.user_id 
+    where
+        u1_0.id=?
+2025-11-06 20:56:18 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        refresh_tokens
+        (created_at, expiry_date, is_revoked, token, user_id) 
+    values
+        (?, ?, ?, ?, ?)
+2025-11-06 20:56:18 [http-nio-8080-exec-4] INFO  c.e.c.service.AuthService - User logged in successfully: 3
+2025-11-06 20:56:18 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    delete 
+    from
+        refresh_tokens 
+    where
+        id=?
+2025-11-06 20:56:18 [http-nio-8080-exec-5] DEBUG o.s.security.web.FilterChainProxy - Securing GET /contacts?page=0&size=10
+2025-11-06 20:56:18 [http-nio-8080-exec-5] DEBUG c.e.c.s.UserDetailsServiceImpl - Loading user by username: sarwar@gamil.com
+2025-11-06 20:56:18 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:56:18 [http-nio-8080-exec-5] DEBUG c.e.c.s.UserDetailsServiceImpl - User loaded successfully: sarwar@gamil.com
+2025-11-06 20:56:18 [http-nio-8080-exec-5] DEBUG c.e.c.s.JwtAuthenticationFilter - User authenticated: sarwar@gamil.com
+2025-11-06 20:56:18 [http-nio-8080-exec-5] DEBUG o.s.security.web.FilterChainProxy - Secured GET /contacts?page=0&size=10
+2025-11-06 20:56:18 [http-nio-8080-exec-5] INFO  c.e.c.controller.ContactController - Get all contacts request received - page: 0, size: 10
+2025-11-06 20:56:18 [http-nio-8080-exec-5] DEBUG c.e.c.service.UserService - Getting current user: sarwar@gamil.com
+2025-11-06 20:56:18 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:56:18 [http-nio-8080-exec-5] INFO  c.e.c.service.ContactService - Fetching all contacts for user: 3
+2025-11-06 20:56:18 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    select
+        top (?) c1_0.id,
+        c1_0.created_at,
+        c1_0.first_name,
+        c1_0.last_name,
+        c1_0.title,
+        c1_0.updated_at,
+        c1_0.user_id 
+    from
+        contacts c1_0 
+    left join
+        users u1_0 
+            on u1_0.id=c1_0.user_id 
+    where
+        u1_0.id=? 
+    order by
+        c1_0.first_name
+2025-11-06 20:56:18 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:56:18 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:56:18 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:56:18 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:56:18 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:56:18 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:56:18 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:56:18 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:56:18 [http-nio-8080-exec-6] DEBUG o.s.security.web.FilterChainProxy - Securing GET /contacts?page=0&size=10
+2025-11-06 20:56:18 [http-nio-8080-exec-6] DEBUG c.e.c.s.UserDetailsServiceImpl - Loading user by username: sarwar@gamil.com
+2025-11-06 20:56:18 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:56:18 [http-nio-8080-exec-6] DEBUG c.e.c.s.UserDetailsServiceImpl - User loaded successfully: sarwar@gamil.com
+2025-11-06 20:56:18 [http-nio-8080-exec-6] DEBUG c.e.c.s.JwtAuthenticationFilter - User authenticated: sarwar@gamil.com
+2025-11-06 20:56:18 [http-nio-8080-exec-6] DEBUG o.s.security.web.FilterChainProxy - Secured GET /contacts?page=0&size=10
+2025-11-06 20:56:18 [http-nio-8080-exec-6] INFO  c.e.c.controller.ContactController - Get all contacts request received - page: 0, size: 10
+2025-11-06 20:56:18 [http-nio-8080-exec-6] DEBUG c.e.c.service.UserService - Getting current user: sarwar@gamil.com
+2025-11-06 20:56:18 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.first_name,
+        u1_0.is_active,
+        u1_0.last_name,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+        or u1_0.phone_number=?
+2025-11-06 20:56:18 [http-nio-8080-exec-6] INFO  c.e.c.service.ContactService - Fetching all contacts for user: 3
+2025-11-06 20:56:18 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        top (?) c1_0.id,
+        c1_0.created_at,
+        c1_0.first_name,
+        c1_0.last_name,
+        c1_0.title,
+        c1_0.updated_at,
+        c1_0.user_id 
+    from
+        contacts c1_0 
+    left join
+        users u1_0 
+            on u1_0.id=c1_0.user_id 
+    where
+        u1_0.id=? 
+    order by
+        c1_0.first_name
+2025-11-06 20:56:18 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:56:18 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:56:18 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:56:18 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:56:18 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:56:18 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 20:56:18 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        e1_0.contact_id,
+        e1_0.id,
+        e1_0.email,
+        e1_0.label 
+    from
+        contact_emails e1_0 
+    where
+        e1_0.contact_id=?
+2025-11-06 20:56:18 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.contact_id,
+        p1_0.id,
+        p1_0.label,
+        p1_0.phone_number 
+    from
+        contact_phones p1_0 
+    where
+        p1_0.contact_id=?
+2025-11-06 21:42:32 [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-11-06 21:42:32 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-11-06 21:42:32 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-11-06 21:42:32 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-11-06 21:42:32 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.

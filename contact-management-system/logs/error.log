@@ -774,3 +774,5 @@ Caused by: java.lang.NumberFormatException: For input string: "0size=10"
 	at org.springframework.validation.DataBinder.convertIfNecessary(DataBinder.java:867)
 	at org.springframework.web.method.annotation.AbstractNamedValueMethodArgumentResolver.convertIfNecessary(AbstractNamedValueMethodArgumentResolver.java:293)
 	... 107 common frames omitted
+2025-11-06 20:54:19 [http-nio-8080-exec-10] ERROR c.e.c.s.UserDetailsServiceImpl - User not found with identifier: user@example.com
+2025-11-06 20:54:19 [http-nio-8080-exec-10] ERROR c.e.c.e.GlobalExceptionHandler - Bad credentials: Bad credentials
